@@ -1,5 +1,6 @@
 ﻿using AutoMapper;
 using ConfigarutionPorject.DAL.EFCORE;
+using ConfigarutionPorject.DAL.Repositories.Abstract;
 using ConfigarutionPorject.Entities;
 using ConfigarutionPorject.Entities.DTOs.CagtegoryDtos;
 using ConfigarutionPorject.Entities.DTOs.ProductDtos;
@@ -13,22 +14,22 @@ namespace ConfigarutionPorject.Controllers
     [ApiController]
     public class ProductsController : ControllerBase
     {
-        private readonly AppBackendContext _context;
+        private readonly IProductRepository _productRepository;
         IMapper _mapper;
-        public ProductsController(AppBackendContext context, IMapper mapper)
+        public ProductsController(IMapper mapper, IProductRepository productRepository)
         {
-            _context = context;
+          
             _mapper = mapper;
+            _productRepository = productRepository;
         }
 
-
+    
         [HttpGet]
 
-        public async Task<ActionResult<GetProductDto>> GetProduct()
+        public async Task<ActionResult<GetProductDto>> GetProduct(int page,int size)
         {
-            var products = await _context.Products.
-               ToListAsync();
-            ;
+            var products = await _productRepository.GetAllPaginatedAsync(page,size,null,"Products");
+            
             var mappedProducts = _mapper.Map<List<GetProductDto>>(products);
             return Ok(mappedProducts);
         }
@@ -38,53 +39,51 @@ namespace ConfigarutionPorject.Controllers
         public async Task<IActionResult> CreateProduct(CreateProductDto dto)
         {
             var product = _mapper.Map<Product>(dto);
-            _context.Products.Add(product);
-            await _context.SaveChangesAsync();
+          await _productRepository.AddProductAsync(product);
+         await    _productRepository.SaveChangesAsync();
             return NoContent();
         }
 
 
         [HttpPut]
 
-        public async Task<IActionResult> UpdateProduct(int id, UpdateProductDto dto)
+        public async Task<IActionResult> UpdateProduct(Guid id, UpdateProductDto dto)
         {
-            var product = await _context.Products.FirstOrDefaultAsync(p => p.Id == id);
+            var product = await _productRepository.Get(p => p.Id == id);
             if (product == null)
             {
                 return NotFound();
             }
             _mapper.Map(dto, product);
-            await _context.SaveChangesAsync();
+          await   _productRepository.SaveChangesAsync();
             return NoContent();
         }
 
 
         [HttpDelete]
 
-        public async Task<IActionResult> DeleteProduct(int id)
+        public async Task<IActionResult> DeleteProduct(Guid id)
         {
-            var product = await _context.Products.FirstOrDefaultAsync(p => p.Id == id);
+            var product = await _productRepository.Get(a=>a.Id==id);
+
             if (product == null)
             {
                 return NotFound();
             }
-            _context.Products.Remove(product);
-            await _context.SaveChangesAsync();
+            _productRepository.DeleteProduct(product.Id);
+          await   _productRepository.SaveChangesAsync();
             return NoContent();
         }
 
         [HttpGet]
 
-        public async Task<ActionResult<GetProductDto>> GetProductById(int id)
+        public async Task<ActionResult<GetProductDto>> GetProductById(Guid id)
         {
-            var product = await _context.Products.FirstOrDefaultAsync(p => p.Id == id);
+            var product = await _productRepository.Get(p => p.Id == id);
             if (product == null)
             {
                 return NotFound();
             }
-
-
-
 
             var productDto = _mapper.Map<GetProductDto>(product);
             return Ok(productDto);

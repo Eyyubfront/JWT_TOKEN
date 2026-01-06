@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "rtLh8XAhpCg=",
+  "dgSpecHash": "gtyhJm1tJgU=",
   "success": true,
-  "projectFilePath": "C:\\Users\\ZENGI2024\\source\\repos\\ConfigarutionPorject\\ConfigarutionPorject\\ConfigarutionPorject.csproj",
+  "projectFilePath": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\ConfigarutionPorject.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\ZENGI2024\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
     "C:\\Users\\ZENGI2024\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\12.0.1\\automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",
@@ -80,9 +80,9 @@
       "code": "NU1510",
       "level": "Warning",
       "message": "PackageReference Microsoft.Extensions.Identity.Core will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
-      "projectPath": "C:\\Users\\ZENGI2024\\source\\repos\\ConfigarutionPorject\\ConfigarutionPorject\\ConfigarutionPorject.csproj",
+      "projectPath": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\ConfigarutionPorject.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\ZENGI2024\\source\\repos\\ConfigarutionPorject\\ConfigarutionPorject\\ConfigarutionPorject.csproj",
+      "filePath": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\ConfigarutionPorject.csproj",
       "libraryId": "Microsoft.Extensions.Identity.Core",
       "targetGraphs": [
         "net10.0"

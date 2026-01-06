@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A990C367-8A41-2EA5-6AA0-0EBA2D9DB020}|ConfigarutionPorject\\ConfigarutionPorject.csproj|c:\\users\\zengi2024\\desktop\\jwt_token\\configarutionporject\\dal\\repositories\\concrete\\efcore\\efproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A990C367-8A41-2EA5-6AA0-0EBA2D9DB020}|ConfigarutionPorject\\ConfigarutionPorject.csproj|solutionrelative:configarutionporject\\dal\\repositories\\concrete\\efcore\\efproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A990C367-8A41-2EA5-6AA0-0EBA2D9DB020}|ConfigarutionPorject\\ConfigarutionPorject.csproj|c:\\users\\zengi2024\\desktop\\jwt_token\\configarutionporject\\dal\\repositories\\abstract\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A990C367-8A41-2EA5-6AA0-0EBA2D9DB020}|ConfigarutionPorject\\ConfigarutionPorject.csproj|solutionrelative:configarutionporject\\dal\\repositories\\abstract\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A990C367-8A41-2EA5-6AA0-0EBA2D9DB020}|ConfigarutionPorject\\ConfigarutionPorject.csproj|c:\\users\\zengi2024\\desktop\\jwt_token\\configarutionporject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A990C367-8A41-2EA5-6AA0-0EBA2D9DB020}|ConfigarutionPorject\\ConfigarutionPorject.csproj|solutionrelative:configarutionporject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A990C367-8A41-2EA5-6AA0-0EBA2D9DB020}|ConfigarutionPorject\\ConfigarutionPorject.csproj|c:\\users\\zengi2024\\desktop\\jwt_token\\configarutionporject\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A990C367-8A41-2EA5-6AA0-0EBA2D9DB020}|ConfigarutionPorject\\ConfigarutionPorject.csproj|solutionrelative:configarutionporject\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A990C367-8A41-2EA5-6AA0-0EBA2D9DB020}|ConfigarutionPorject\\ConfigarutionPorject.csproj|c:\\users\\zengi2024\\desktop\\jwt_token\\configarutionporject\\entities\\baseentitiy\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A990C367-8A41-2EA5-6AA0-0EBA2D9DB020}|ConfigarutionPorject\\ConfigarutionPorject.csproj|solutionrelative:configarutionporject\\entities\\baseentitiy\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A990C367-8A41-2EA5-6AA0-0EBA2D9DB020}|ConfigarutionPorject\\ConfigarutionPorject.csproj|c:\\users\\zengi2024\\desktop\\jwt_token\\configarutionporject\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A990C367-8A41-2EA5-6AA0-0EBA2D9DB020}|ConfigarutionPorject\\ConfigarutionPorject.csproj|solutionrelative:configarutionporject\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A990C367-8A41-2EA5-6AA0-0EBA2D9DB020}|ConfigarutionPorject\\ConfigarutionPorject.csproj|c:\\users\\zengi2024\\desktop\\jwt_token\\configarutionporject\\entities\\dtos\\productdtos\\getproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A990C367-8A41-2EA5-6AA0-0EBA2D9DB020}|ConfigarutionPorject\\ConfigarutionPorject.csproj|solutionrelative:configarutionporject\\entities\\dtos\\productdtos\\getproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A990C367-8A41-2EA5-6AA0-0EBA2D9DB020}|ConfigarutionPorject\\ConfigarutionPorject.csproj|c:\\users\\zengi2024\\desktop\\jwt_token\\configarutionporject\\profiles\\productprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A990C367-8A41-2EA5-6AA0-0EBA2D9DB020}|ConfigarutionPorject\\ConfigarutionPorject.csproj|solutionrelative:configarutionporject\\profiles\\productprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A990C367-8A41-2EA5-6AA0-0EBA2D9DB020}|ConfigarutionPorject\\ConfigarutionPorject.csproj|c:\\users\\zengi2024\\desktop\\jwt_token\\configarutionporject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A990C367-8A41-2EA5-6AA0-0EBA2D9DB020}|ConfigarutionPorject\\ConfigarutionPorject.csproj|solutionrelative:configarutionporject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "ConfigarutionPorject\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "ConfigarutionPorject\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAA5wEMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T18:41:36.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\Entities\\BaseEntitiy\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "ConfigarutionPorject\\Entities\\BaseEntitiy\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\Entities\\BaseEntitiy\\BaseEntity.cs",
+              "RelativeToolTip": "ConfigarutionPorject\\Entities\\BaseEntitiy\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T18:31:29.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ConfigarutionPorject\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ConfigarutionPorject\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAA5wB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T18:16:27.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\Program.cs",
+              "RelativeDocumentMoniker": "ConfigarutionPorject\\Program.cs",
+              "ToolTip": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\Program.cs",
+              "RelativeToolTip": "ConfigarutionPorject\\Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAC0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T17:57:36.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EFProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\DAL\\Repositories\\Concrete\\EFCore\\EFProductRepository.cs",
+              "RelativeDocumentMoniker": "ConfigarutionPorject\\DAL\\Repositories\\Concrete\\EFCore\\EFProductRepository.cs",
+              "ToolTip": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\DAL\\Repositories\\Concrete\\EFCore\\EFProductRepository.cs",
+              "RelativeToolTip": "ConfigarutionPorject\\DAL\\Repositories\\Concrete\\EFCore\\EFProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T17:44:19.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\DAL\\Repositories\\Abstract\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "ConfigarutionPorject\\DAL\\Repositories\\Abstract\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\DAL\\Repositories\\Abstract\\IProductRepository.cs",
+              "RelativeToolTip": "ConfigarutionPorject\\DAL\\Repositories\\Abstract\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T17:39:13.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductProfiles.cs",
+              "DocumentMoniker": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\Profiles\\ProductProfiles.cs",
+              "RelativeDocumentMoniker": "ConfigarutionPorject\\Profiles\\ProductProfiles.cs",
+              "ToolTip": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\Profiles\\ProductProfiles.cs",
+              "RelativeToolTip": "ConfigarutionPorject\\Profiles\\ProductProfiles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T17:54:04.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\Entities\\DTOs\\ProductDtos\\GetProductDto.cs",
+              "RelativeDocumentMoniker": "ConfigarutionPorject\\Entities\\DTOs\\ProductDtos\\GetProductDto.cs",
+              "ToolTip": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\Entities\\DTOs\\ProductDtos\\GetProductDto.cs",
+              "RelativeToolTip": "ConfigarutionPorject\\Entities\\DTOs\\ProductDtos\\GetProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T17:54:34.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\appsettings.json",
+              "RelativeDocumentMoniker": "ConfigarutionPorject\\appsettings.json",
+              "ToolTip": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\appsettings.json",
+              "RelativeToolTip": "ConfigarutionPorject\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-05T12:11:50.974Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

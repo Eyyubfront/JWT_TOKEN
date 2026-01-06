@@ -1,4 +1,6 @@
-using ConfigarutionPorject.DAL.EFCORE;
+﻿using ConfigarutionPorject.DAL.EFCORE;
+using ConfigarutionPorject.DAL.Repositories.Abstract;
+using ConfigarutionPorject.DAL.Repositories.Concrete.EFCore;
 using ConfigarutionPorject.Entities;
 using ConfigarutionPorject.Entities.Auth;
 using FluentValidation.AspNetCore;
@@ -8,8 +10,9 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using System.Reflection;
 using System.Text;
-var builder = WebApplication.CreateBuilder(args);
 
+
+var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers().AddFluentValidation(config =>
 {
     config.RegisterValidatorsFromAssembly(Assembly.GetExecutingAssembly());
@@ -42,6 +45,7 @@ builder.Services.AddAuthentication(opt =>
         ClockSkew = TimeSpan.Zero
     };
 });
+builder.Services.AddScoped<IProductRepository,EFProductRepository>();
 
 builder.Services.AddAutoMapper(Assembly.GetExecutingAssembly());
 

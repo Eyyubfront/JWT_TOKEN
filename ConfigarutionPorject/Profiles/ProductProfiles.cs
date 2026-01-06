@@ -8,7 +8,7 @@ namespace ConfigarutionPorject.Profiles
     {
         public ProductProfiles()
         {
-            CreateMap<Product, GetProductDto>();
+            CreateMap<Product, GetProductDto>().ReverseMap();
             CreateMap<CreateProductDto, Category>();
             CreateMap<UpdateProductDto, Category>();
         }

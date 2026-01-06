@@ -4232,11 +4232,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ZENGI2024\\source\\repos\\ConfigarutionPorject\\ConfigarutionPorject\\ConfigarutionPorject.csproj",
+      "projectUniqueName": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\ConfigarutionPorject.csproj",
       "projectName": "ConfigarutionPorject",
-      "projectPath": "C:\\Users\\ZENGI2024\\source\\repos\\ConfigarutionPorject\\ConfigarutionPorject\\ConfigarutionPorject.csproj",
+      "projectPath": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\ConfigarutionPorject.csproj",
       "packagesPath": "C:\\Users\\ZENGI2024\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ZENGI2024\\source\\repos\\ConfigarutionPorject\\ConfigarutionPorject\\obj\\",
+      "outputPath": "C:\\Users\\ZENGI2024\\Desktop\\JWT_TOKEN\\ConfigarutionPorject\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
