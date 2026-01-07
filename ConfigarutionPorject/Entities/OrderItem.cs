@@ -1,11 +1,13 @@
-﻿namespace ConfigarutionPorject.Entities
+﻿using ConfigarutionPorject.Entities.BaseEntitiy;
+
+namespace ConfigarutionPorject.Entities
 {
-    public class OrderItem
+    public class OrderItem: BaseEntity
     {
-        public int Id { get; set; }
-        public int OrderId { get; set; }
+      
+        public Guid OrderId { get; set; }
     
-        public int ProductId { get; set; }
+        public Guid ProductId { get; set; }
         public Order Order { get; set; }
         public Product Product { get; set; }
         public int Quantity { get; set; }

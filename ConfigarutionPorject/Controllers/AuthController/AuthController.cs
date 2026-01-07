@@ -31,7 +31,7 @@ namespace ConfigarutionPorject.Controllers.AuthController
             _roleManager = roleManager;
             _mapper = mapper;
             _config = config;
-            _tokenOptions = _config.GetSection("TokenOption").Get<TokenOption>();
+            _tokenOptions = _config.GetSection("TokenOptions").Get<TokenOption>();
         }
 
 

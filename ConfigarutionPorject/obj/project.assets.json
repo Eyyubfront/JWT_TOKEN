@@ -832,7 +832,7 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Extensions.Identity.Core/10.0.1": {
+      "Microsoft.Extensions.Identity.Core/10.0.0": {
         "type": "package",
         "compile": {
           "lib/net10.0/_._": {
@@ -3331,10 +3331,10 @@
         "useSharedDesignerContext.txt"
       ]
     },
-    "Microsoft.Extensions.Identity.Core/10.0.1": {
-      "sha512": "4wSCD6w3X7Jilz8+WgzLd385qFEkJze8V+Ec8B4PBmCYbDcWZSQNaUxbcNkHaup8bJRPqASrQVqzWxoK4/3XtA==",
+    "Microsoft.Extensions.Identity.Core/10.0.0": {
+      "sha512": "EstJPVPxd71mTw5x4pbnUvSpPi3xWDNasM0QZx0p2J6bCxQkq7YNksRUJvOfFN28VCMrGRejnheNaGLDy/ROQQ==",
       "type": "package",
-      "path": "microsoft.extensions.identity.core/10.0.1",
+      "path": "microsoft.extensions.identity.core/10.0.0",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -3346,7 +3346,7 @@
         "lib/net462/Microsoft.Extensions.Identity.Core.xml",
         "lib/netstandard2.0/Microsoft.Extensions.Identity.Core.dll",
         "lib/netstandard2.0/Microsoft.Extensions.Identity.Core.xml",
-        "microsoft.extensions.identity.core.10.0.1.nupkg.sha512",
+        "microsoft.extensions.identity.core.10.0.0.nupkg.sha512",
         "microsoft.extensions.identity.core.nuspec"
       ]
     },
@@ -4221,7 +4221,7 @@
       "Microsoft.EntityFrameworkCore >= 10.0.1",
       "Microsoft.EntityFrameworkCore.SqlServer >= 10.0.1",
       "Microsoft.EntityFrameworkCore.Tools >= 10.0.1",
-      "Microsoft.Extensions.Identity.Core >= 10.0.1",
+      "Microsoft.Extensions.Identity.Core >= 10.0.0",
       "Swashbuckle.AspNetCore >= 10.0.1"
     ]
   },
@@ -4311,7 +4311,7 @@
           },
           "Microsoft.Extensions.Identity.Core": {
             "target": "Package",
-            "version": "[10.0.1, )"
+            "version": "[10.0.0, )"
           },
           "Swashbuckle.AspNetCore": {
             "target": "Package",

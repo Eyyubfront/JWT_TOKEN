@@ -28,7 +28,7 @@ namespace ConfigarutionPorject.Controllers
 
         public async Task<ActionResult<GetProductDto>> GetProduct(int page,int size)
         {
-            var products = await _productRepository.GetAllPaginatedAsync(page,size,null,"Products");
+            var products = await _productRepository.GetAllPaginatedAsync(page,size,null, "Category");
             
             var mappedProducts = _mapper.Map<List<GetProductDto>>(products);
             return Ok(mappedProducts);
@@ -39,7 +39,7 @@ namespace ConfigarutionPorject.Controllers
         public async Task<IActionResult> CreateProduct(CreateProductDto dto)
         {
             var product = _mapper.Map<Product>(dto);
-          await _productRepository.AddProductAsync(product);
+          await _productRepository.AddAsync(product);
          await    _productRepository.SaveChangesAsync();
             return NoContent();
         }
@@ -70,7 +70,7 @@ namespace ConfigarutionPorject.Controllers
             {
                 return NotFound();
             }
-            _productRepository.DeleteProduct(product.Id);
+            _productRepository.Delete(product.Id);
           await   _productRepository.SaveChangesAsync();
             return NoContent();
         }

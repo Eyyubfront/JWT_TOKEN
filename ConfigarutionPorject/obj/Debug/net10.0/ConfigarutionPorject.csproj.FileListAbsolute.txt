@@ -178,8 +178,8 @@ C:\Users\ZENGI2024\source\repos\ConfigarutionPorject\ConfigarutionPorject\obj\De
 C:\Users\ZENGI2024\source\repos\ConfigarutionPorject\ConfigarutionPorject\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 C:\Users\ZENGI2024\source\repos\ConfigarutionPorject\ConfigarutionPorject\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 C:\Users\ZENGI2024\Desktop\JWT_TOKEN\ConfigarutionPorject\bin\Debug\net10.0\appsettings.Development.json
-C:\Users\ZENGI2024\Desktop\JWT_TOKEN\ConfigarutionPorject\bin\Debug\net10.0\ConfigarutionPorject.staticwebassets.endpoints.json
 C:\Users\ZENGI2024\Desktop\JWT_TOKEN\ConfigarutionPorject\bin\Debug\net10.0\appsettings.json
+C:\Users\ZENGI2024\Desktop\JWT_TOKEN\ConfigarutionPorject\bin\Debug\net10.0\ConfigarutionPorject.staticwebassets.endpoints.json
 C:\Users\ZENGI2024\Desktop\JWT_TOKEN\ConfigarutionPorject\bin\Debug\net10.0\ConfigarutionPorject.exe
 C:\Users\ZENGI2024\Desktop\JWT_TOKEN\ConfigarutionPorject\bin\Debug\net10.0\ConfigarutionPorject.deps.json
 C:\Users\ZENGI2024\Desktop\JWT_TOKEN\ConfigarutionPorject\bin\Debug\net10.0\ConfigarutionPorject.runtimeconfig.json
@@ -349,10 +349,10 @@ C:\Users\ZENGI2024\Desktop\JWT_TOKEN\ConfigarutionPorject\obj\Debug\net10.0\stat
 C:\Users\ZENGI2024\Desktop\JWT_TOKEN\ConfigarutionPorject\obj\Debug\net10.0\staticwebassets.development.json
 C:\Users\ZENGI2024\Desktop\JWT_TOKEN\ConfigarutionPorject\obj\Debug\net10.0\staticwebassets.build.endpoints.json
 C:\Users\ZENGI2024\Desktop\JWT_TOKEN\ConfigarutionPorject\obj\Debug\net10.0\swae.build.ex.cache
-C:\Users\ZENGI2024\Desktop\JWT_TOKEN\ConfigarutionPorject\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 C:\Users\ZENGI2024\Desktop\JWT_TOKEN\ConfigarutionPorject\obj\Debug\net10.0\Configar.7333AED3.Up2Date
 C:\Users\ZENGI2024\Desktop\JWT_TOKEN\ConfigarutionPorject\obj\Debug\net10.0\ConfigarutionPorject.dll
 C:\Users\ZENGI2024\Desktop\JWT_TOKEN\ConfigarutionPorject\obj\Debug\net10.0\refint\ConfigarutionPorject.dll
 C:\Users\ZENGI2024\Desktop\JWT_TOKEN\ConfigarutionPorject\obj\Debug\net10.0\ConfigarutionPorject.pdb
 C:\Users\ZENGI2024\Desktop\JWT_TOKEN\ConfigarutionPorject\obj\Debug\net10.0\ConfigarutionPorject.genruntimeconfig.cache
 C:\Users\ZENGI2024\Desktop\JWT_TOKEN\ConfigarutionPorject\obj\Debug\net10.0\ref\ConfigarutionPorject.dll
+C:\Users\ZENGI2024\Desktop\JWT_TOKEN\ConfigarutionPorject\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

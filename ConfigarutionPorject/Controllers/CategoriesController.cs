@@ -41,7 +41,7 @@ namespace ConfigarutionPorject.Controllers
         }
 
         [HttpPut]
-        public async Task<IActionResult> UpdateCategory(int id, UpdateCategoryDto dto)
+        public async Task<IActionResult> UpdateCategory(Guid id, UpdateCategoryDto dto)
         {
             var category = await _context.Categorys.FirstOrDefaultAsync(c => c.Id == id);
             if (category == null)
@@ -53,7 +53,7 @@ namespace ConfigarutionPorject.Controllers
             return NoContent();
         }
         [HttpGet]
-        public async Task<ActionResult<GetCategoryDto>> GetCategoryId(int id)
+        public async Task<ActionResult<GetCategoryDto>> GetCategoryId(Guid id)
         {
             var category = await _context.Categorys.FirstOrDefaultAsync(c => c.Id == id);
 
@@ -73,7 +73,7 @@ namespace ConfigarutionPorject.Controllers
 
 
         [HttpDelete]
-        public async Task<IActionResult> DeleteCategory(int id)
+        public async Task<IActionResult> DeleteCategory(Guid id)
         {
             var category = await _context.Categorys.FirstOrDefaultAsync(c => c.Id == id);
             if (category == null)

@@ -39,9 +39,9 @@ namespace ConfigarutionPorject.Controllers
 
         [HttpPut]
 
-        public async Task<IActionResult> UpdateOrderItem(int id, UpdateOrderDto dto)
+        public async Task<IActionResult> UpdateOrderItem(Guid id, UpdateOrderDto dto)
         {
-            var orderitem = await _context.OrderItems.FirstOrDefaultAsync(c => c.Id == id);
+            var orderitem = await _context.OrderItems.FirstOrDefaultAsync(c => c.Id==id);
             if (orderitem == null)
             {
                 return NotFound();
@@ -53,7 +53,7 @@ namespace ConfigarutionPorject.Controllers
 
         [HttpDelete]
 
-        public async Task<IActionResult> DeleteOrderItem(int id)
+        public async Task<IActionResult> DeleteOrderItem(Guid id)
         {
             var orderitem = await _context.OrderItems.FirstOrDefaultAsync(c => c.Id == id);
             if (orderitem == null)
@@ -67,7 +67,7 @@ namespace ConfigarutionPorject.Controllers
 
         [HttpGet]
 
-        public async Task<ActionResult<GetOrderDto>> GetOrderItemId(int id)
+        public async Task<ActionResult<GetOrderDto>> GetOrderItemId(Guid id)
         {
             var orderitem = await _context.OrderItems.FirstOrDefaultAsync(c => c.Id == id);
             if (orderitem == null)
